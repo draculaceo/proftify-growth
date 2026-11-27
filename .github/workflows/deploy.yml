@@ -25,7 +25,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - name: Build
         env:
-          BASE_PATH: /${{ github.event.repository.name }}/
+         BASE_PATH: /
         run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
